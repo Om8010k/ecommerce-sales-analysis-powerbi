@@ -5,9 +5,23 @@ Interactive E-Commerce Sales Analysis Dashboard built using Power BI with KPIs, 
 
 ### Turning Raw Data into Business Insights | A Power BI Data Story
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/POWER%20BI-Analytics-yellow?style=for-the-badge&logo=powerbi](https://img.shields.io/badge/POWER%20BI-Analytics-yellow?style=for-the-badge\&logo=powerbi)" />   \<img src="[https://img.shields.io/badge/DAX-Measures-blue?style=for-the-badge](https://img.shields.io/badge/DAX-Measures-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/POWER%20QUERY-Data%20Cleaning-purple?style=for-the-badge](https://img.shields.io/badge/POWER%20QUERY-Data%20Cleaning-purple?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/DATA%20ANALYTICS-Project-orange?style=for-the-badge](https://img.shields.io/badge/DATA%20ANALYTICS-Project-orange?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/POWER%20BI-Analytics-yellow?style=for-the-badge&logo=powerbi" />
+  <img src="https://img.shields.io/badge/DAX-Measures-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/POWER%20QUERY-Data%20Cleaning-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DATA%20ANALYTICS-Project-orange?style=for-the-badge" />
+</p>
 
 ---
+
+# 📌 1. Project Overview
+
+**E-Commerce Sales & Performance Dashboard** is an interactive Business Intelligence project developed using Microsoft Power BI.
+
+This project explores e-commerce sales data and transforms raw information into meaningful visual insights.
+
+The dashboard focuses on sales performance, customer ratings, payment preferences, regional distribution, product categories and sales trends.
+
 
 # 📌 1. Project Overview
 

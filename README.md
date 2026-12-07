@@ -192,6 +192,6 @@ The project is intended to demonstrate practical skills in Power BI, data visual
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you find this project interesting, feel free to explore the repository!
-\</p>
+<p align="center">
+  ⭐ If you find this project interesting, feel free to explore the repository!
+</p>

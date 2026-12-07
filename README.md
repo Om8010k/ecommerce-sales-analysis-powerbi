@@ -22,15 +22,6 @@ This project explores e-commerce sales data and transforms raw information into 
 
 The dashboard focuses on sales performance, customer ratings, payment preferences, regional distribution, product categories and sales trends.
 
-
-# 📌 1. Project Overview
-
-**E-Commerce Sales & Performance Dashboard** is an interactive Business Intelligence project developed using Microsoft Power BI.
-
-This project explores e-commerce sales data and transforms raw information into meaningful visual insights.
-
-The dashboard focuses on sales performance, customer ratings, payment preferences, regional distribution, product categories and sales trends.
-
 **Project Theme:** E-Commerce Business Analytics
 
 **Developed By:** Om Kasadiwar
